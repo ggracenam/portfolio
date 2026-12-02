@@ -86,6 +86,15 @@ html {
   overflow-x: clip;
 }
 
+/* Pieces that are still laid out at full size before the page script runs must never widen the page
+   (phones otherwise zoom out to fit them, then snap back). */
+main {
+  overflow-x: clip;
+}
+.intro-root {
+  overflow: clip;
+}
+
 body {
   background: var(--bg);
   color: var(--fg);

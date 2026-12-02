@@ -1,3 +1,10 @@
+/**
+ * Password lock on/off. The site is OPEN by default. To lock it, set the environment variable
+ * NEXT_PUBLIC_SITE_LOCK to "on" (Vercel: Settings -> Environment Variables) and redeploy; remove it
+ * (or set it to anything else) and redeploy to open the site again.
+ */
+export const lockEnabled = process.env.NEXT_PUBLIC_SITE_LOCK === "on";
+
 export const site = {
   name: "You Rim Nam",
   nickname: "Grace",

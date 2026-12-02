@@ -7,7 +7,7 @@ import { HaloCursor } from "@/components/halo-cursor";
 import { AboutOverlay } from "@/components/about-overlay";
 import { BackWatcher } from "@/components/back-link";
 import { IntroCard } from "@/components/intro-card";
-import { site } from "@/data/site";
+import { site, lockEnabled } from "@/data/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://yourimnam.com"),
@@ -56,7 +56,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <AboutOverlay />
         <HaloCursor />
         <BackWatcher />
-        <IntroCard />
+        {lockEnabled && <IntroCard />}
       </body>
     </html>
   );
